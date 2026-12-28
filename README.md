@@ -2,6 +2,8 @@
 
 A shared AI memory layer that several AIs read and write together: one master copy of your notes in **Google Drive**, version history in a **private GitHub repo**, and an **Obsidian** graph on Mac, iPhone and iPad.
 
+**Project work (v5.1):** the newer way is one folder per project, holding its sources, notes, decisions, audit trail, handoff and final files, with no central audit log, no decision ledger and no folder numbering. See [Keystone](https://github.com/jkelvin-com/keystone). This repo still ships the v5.0 vault engine with its ten numbered branches; the code has not changed.
+
 ## v5.0: the live engine
 
 v5 ships the actual code that runs the author's own vault every day, with personal content removed. Python 3 standard library only, one config file.
